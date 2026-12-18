@@ -1,0 +1,57 @@
+
+[
+    {
+        "origin": "Delhi",
+        "destination": "Jaipur",
+        "budget": 5000,
+        "travellers": 1,
+        "days": 2,
+        "nights": 1,
+        "preference": "Sightseeing"
+    },
+    {
+        "origin": "Delhi",
+        "destination": "Jaipur",
+        "budget": 2500,
+        "travellers": 1,
+        "days": 2,
+        "nights": 1,
+        "preference": "Budget Travel"
+    },
+    {
+        "origin": "Delhi",
+        "destination": "Agra",
+        "budget": 4000,
+        "travellers": 2,
+        "days": 2,
+        "nights": 1,
+        "preference": "Historical Places"
+    },
+    {
+        "origin": "Delhi",
+        "destination": "Rishikesh",
+        "budget": 6000,
+        "travellers": 1,
+        "days": 2,
+        "nights": 1,
+        "preference": "Adventure"
+    },
+    {
+        "origin": "Delhi",
+        "destination": "Amritsar",
+        "budget": 4500,
+        "travellers": 1,
+        "days": 2,
+        "nights": 1,
+        "preference": "Cultural Experience"
+    },
+    {
+        "origin": "Delhi",
+        "destination": "Jaipur",
+        "budget": 500,
+        "travellers": 1,
+        "days": 2,
+        "nights": 1,
+        "preference": "Sightseeing"
+    }
+]

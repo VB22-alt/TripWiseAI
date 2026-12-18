@@ -1,0 +1,13 @@
+
+langchain
+langgraph
+langchain-ollama
+langchain-mcp-adapters
+fastmcp
+mcp-server-fetch
+langfuse
+python-dotenv
+pydantic
+streamlit
+pytest
+pytest-asyncio

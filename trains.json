@@ -1,0 +1,99 @@
+
+[
+    {
+        "train_id": "T001",
+        "train_name": "Jaipur Express",
+        "origin": "Delhi",
+        "destination": "Jaipur",
+        "departure": "06:00",
+        "arrival": "10:30",
+        "return_departure": "17:30",
+        "return_arrival": "22:00",
+        "class": "AC 3 Tier",
+        "one_way_fare": 900
+    },
+    {
+        "train_id": "T002",
+        "train_name": "Jaipur Weekend Express",
+        "origin": "Delhi",
+        "destination": "Jaipur",
+        "departure": "05:30",
+        "arrival": "11:00",
+        "return_departure": "17:00",
+        "return_arrival": "22:30",
+        "class": "Sleeper",
+        "one_way_fare": 350
+    },
+    {
+        "train_id": "T003",
+        "train_name": "Agra Express",
+        "origin": "Delhi",
+        "destination": "Agra",
+        "departure": "06:00",
+        "arrival": "09:00",
+        "return_departure": "18:00",
+        "return_arrival": "21:00",
+        "class": "AC Chair Car",
+        "one_way_fare": 650
+    },
+    {
+        "train_id": "T004",
+        "train_name": "Agra Passenger Express",
+        "origin": "Delhi",
+        "destination": "Agra",
+        "departure": "05:30",
+        "arrival": "09:30",
+        "return_departure": "17:30",
+        "return_arrival": "21:30",
+        "class": "Second Sitting",
+        "one_way_fare": 180
+    },
+    {
+        "train_id": "T005",
+        "train_name": "Rishikesh Express",
+        "origin": "Delhi",
+        "destination": "Rishikesh",
+        "departure": "05:00",
+        "arrival": "11:30",
+        "return_departure": "16:00",
+        "return_arrival": "22:30",
+        "class": "AC 3 Tier",
+        "one_way_fare": 950
+    },
+    {
+        "train_id": "T006",
+        "train_name": "Rishikesh Weekend Express",
+        "origin": "Delhi",
+        "destination": "Rishikesh",
+        "departure": "04:30",
+        "arrival": "11:30",
+        "return_departure": "15:30",
+        "return_arrival": "22:30",
+        "class": "Sleeper",
+        "one_way_fare": 400
+    },
+    {
+        "train_id": "T007",
+        "train_name": "Amritsar Express",
+        "origin": "Delhi",
+        "destination": "Amritsar",
+        "departure": "06:00",
+        "arrival": "12:00",
+        "return_departure": "16:30",
+        "return_arrival": "22:30",
+        "class": "AC Chair Car",
+        "one_way_fare": 1000
+    },
+    {
+        "train_id": "T008",
+        "train_name": "Amritsar Budget Express",
+        "origin": "Delhi",
+        "destination": "Amritsar",
+        "departure": "05:00",
+        "arrival": "12:00",
+        "return_departure": "15:30",
+        "return_arrival": "22:30",
+        "class": "Sleeper",
+        "one_way_fare": 450
+    }
+]

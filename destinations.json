@@ -1,0 +1,124 @@
+
+[
+    {
+        "city": "Jaipur",
+        "latitude": 26.9124,
+        "longitude": 75.7873,
+        "food_per_day": 350,
+        "local_transport_per_day": 250,
+        "activities": [
+            {
+                "name": "Hawa Mahal",
+                "cost": 50,
+                "type": "outdoor"
+            },
+            {
+                "name": "City Palace",
+                "cost": 300,
+                "type": "indoor"
+            },
+            {
+                "name": "Amer Fort",
+                "cost": 100,
+                "type": "outdoor"
+            },
+            {
+                "name": "Johari Bazaar",
+                "cost": 0,
+                "type": "outdoor"
+            },
+            {
+                "name": "Albert Hall Museum",
+                "cost": 100,
+                "type": "indoor"
+            }
+        ]
+    },
+    {
+        "city": "Agra",
+        "latitude": 27.1767,
+        "longitude": 78.0081,
+        "food_per_day": 300,
+        "local_transport_per_day": 200,
+        "activities": [
+            {
+                "name": "Taj Mahal",
+                "cost": 250,
+                "type": "outdoor"
+            },
+            {
+                "name": "Agra Fort",
+                "cost": 50,
+                "type": "outdoor"
+            },
+            {
+                "name": "Taj Museum",
+                "cost": 0,
+                "type": "indoor"
+            },
+            {
+                "name": "Sadar Bazaar",
+                "cost": 0,
+                "type": "outdoor"
+            }
+        ]
+    },
+    {
+        "city": "Rishikesh",
+        "latitude": 30.0869,
+        "longitude": 78.2676,
+        "food_per_day": 350,
+        "local_transport_per_day": 200,
+        "activities": [
+            {
+                "name": "River Rafting",
+                "cost": 800,
+                "type": "outdoor"
+            },
+            {
+                "name": "Triveni Ghat",
+                "cost": 0,
+                "type": "outdoor"
+            },
+            {
+                "name": "Beatles Ashram",
+                "cost": 150,
+                "type": "outdoor"
+            },
+            {
+                "name": "Yoga Session",
+                "cost": 300,
+                "type": "indoor"
+            }
+        ]
+    },
+    {
+        "city": "Amritsar",
+        "latitude": 31.6340,
+        "longitude": 74.8723,
+        "food_per_day": 300,
+        "local_transport_per_day": 250,
+        "activities": [
+            {
+                "name": "Golden Temple",
+                "cost": 0,
+                "type": "outdoor"
+            },
+            {
+                "name": "Jallianwala Bagh",
+                "cost": 0,
+                "type": "outdoor"
+            },
+            {
+                "name": "Partition Museum",
+                "cost": 50,
+                "type": "indoor"
+            },
+            {
+                "name": "Wagah Border Ceremony",
+                "cost": 0,
+                "type": "outdoor"
+            }
+        ]
+    }
+]

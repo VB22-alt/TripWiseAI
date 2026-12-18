@@ -1,0 +1,111 @@
+
+[
+    {
+        "hotel_id": "H001",
+        "hotel_name": "Jaipur City Hotel",
+        "city": "Jaipur",
+        "type": "Standard Hotel",
+        "price_per_night": 1800,
+        "room_capacity": 2,
+        "rating": 4.3
+    },
+    {
+        "hotel_id": "H002",
+        "hotel_name": "Jaipur Budget Stay",
+        "city": "Jaipur",
+        "type": "Budget Hotel",
+        "price_per_night": 900,
+        "room_capacity": 2,
+        "rating": 4.0
+    },
+    {
+        "hotel_id": "H003",
+        "hotel_name": "Jaipur Backpackers Hostel",
+        "city": "Jaipur",
+        "type": "Hostel",
+        "price_per_night": 450,
+        "room_capacity": 1,
+        "rating": 3.8
+    },
+    {
+        "hotel_id": "H004",
+        "hotel_name": "Agra City Hotel",
+        "city": "Agra",
+        "type": "Standard Hotel",
+        "price_per_night": 1600,
+        "room_capacity": 2,
+        "rating": 4.2
+    },
+    {
+        "hotel_id": "H005",
+        "hotel_name": "Agra Budget Stay",
+        "city": "Agra",
+        "type": "Budget Hotel",
+        "price_per_night": 800,
+        "room_capacity": 2,
+        "rating": 4.0
+    },
+    {
+        "hotel_id": "H006",
+        "hotel_name": "Agra Backpackers Hostel",
+        "city": "Agra",
+        "type": "Hostel",
+        "price_per_night": 400,
+        "room_capacity": 1,
+        "rating": 3.7
+    },
+    {
+        "hotel_id": "H007",
+        "hotel_name": "Rishikesh Riverside Hotel",
+        "city": "Rishikesh",
+        "type": "Standard Hotel",
+        "price_per_night": 2000,
+        "room_capacity": 2,
+        "rating": 4.4
+    },
+    {
+        "hotel_id": "H008",
+        "hotel_name": "Rishikesh Budget Stay",
+        "city": "Rishikesh",
+        "type": "Budget Hotel",
+        "price_per_night": 1000,
+        "room_capacity": 2,
+        "rating": 4.1
+    },
+    {
+        "hotel_id": "H009",
+        "hotel_name": "Rishikesh Backpackers Hostel",
+        "city": "Rishikesh",
+        "type": "Hostel",
+        "price_per_night": 500,
+        "room_capacity": 1,
+        "rating": 3.9
+    },
+    {
+        "hotel_id": "H010",
+        "hotel_name": "Amritsar City Hotel",
+        "city": "Amritsar",
+        "type": "Standard Hotel",
+        "price_per_night": 1700,
+        "room_capacity": 2,
+        "rating": 4.3
+    },
+    {
+        "hotel_id": "H011",
+        "hotel_name": "Amritsar Budget Stay",
+        "city": "Amritsar",
+        "type": "Budget Hotel",
+        "price_per_night": 850,
+        "room_capacity": 2,
+        "rating": 4.0
+    },
+    {
+        "hotel_id": "H012",
+        "hotel_name": "Amritsar Backpackers Hostel",
+        "city": "Amritsar",
+        "type": "Hostel",
+        "price_per_night": 400,
+        "room_capacity": 1,
+        "rating": 3.8
+    }
+]
